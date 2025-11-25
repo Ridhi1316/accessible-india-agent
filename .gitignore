@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+memory_bank.db
+*.sqlite3
+.vscode/
+.DS_Store
+venv/
